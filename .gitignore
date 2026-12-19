@@ -1,0 +1,4 @@
+scale_history_*.csv
+__pycache__/
+.venv/
+.Rhistory
